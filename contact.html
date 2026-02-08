@@ -18,25 +18,30 @@
                 <ul>
                     <li>
                         <i class="fa-regular fa-house"></i>
-                        <a href="index.html">home</a>
+                        <a href="index.html" id="home_btn">home</a>
                     </li>
                     <li>
                         <i class="fa-regular fa-user"></i>
-                        <a href="about.html">about me </a>
+                        <a href="about.html" id="about_btn">about me </a>
                     </li>
                     <li>
                         <i class="fa-regular fa-id-card"></i>
-                        <a href="portfolio.html">portfolio</a>
+                        <a href="portfolio.html" id="portfolio_btn">portfolio</a>
                     </li>
                     <li>
                         <i class="fa-solid fa-briefcase"></i>
-                        <a href="resume.html">resume</a>
+                        <a href="resume.html" id="resume_btn">resume</a>
                     </li>
                     <li>
                         <i class="fa-regular fa-envelope"></i>
-                        <a href="contact.html">contact</a>
+                        <a href="contact.html" id="contact_btn">contact</a>
                     </li>
                 </ul>
+                <div class="datentime">
+                    <div class="dot"></div>
+                    <div class="date"></div>
+                    <div class=time></div>
+                </div>
 
                 <div class="bottomcontent">
                     <div class="social">
@@ -53,7 +58,9 @@
 
                 </div>
             </div>
-            <div class="clock-div"><h2 id="clock"></h2></div>
+            <div class="clock-div">
+                <h2 id="clock"></h2>
+            </div>
             <!-- side panel content end here  -->
             <!-- bg video start here  -->
 
@@ -71,14 +78,17 @@
                     <h2>LET"S TALK</h2>
 
                 </div>
-                <form action="">
-                    <input type="text" placeholder="name" id="name">
-                    <input type="email" name="" id="email" placeholder="email">
-                    <textarea name="" id="message" placeholder="how can we help you "></textarea>
-                    <button type="submit" id="button_sendmessage"> send message </button>
-                </form>
+               <form id="contactForm">
+  <input type="text" id="name" name="name" placeholder="name">
+  <input type="email" id="email" name="email" placeholder="email">
 
-                    
+  <textarea id="message" name="message" placeholder="how can we help you"></textarea>
+
+  <button type="submit">send message</button>
+</form>
+
+
+
 
                 <div class="direction_cont">
                     <div class="location">
@@ -101,4 +111,5 @@
 
 </body>
 <script src="js/app.js"></script>
+
 </html>

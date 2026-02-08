@@ -61,32 +61,32 @@ li {
 }
 
 .time {
-  border-radius: 20px;
-  padding: 10px;
-  /* background: radial-gradient(circle, #ff4d6d, #b1122b); */
-  /* color: #3a0715; */
-  text-align: right;
+    border-radius: 20px;
+    padding: 10px;
+    /* background: radial-gradient(circle, #ff4d6d, #b1122b); */
+    /* color: #3a0715; */
+    text-align: right;
 }
 
 .date {
-  border-radius: 20px;
-  padding: 10px;
-  /* color: #3a0715; */
+    border-radius: 20px;
+    padding: 10px;
+    /* color: #3a0715; */
 }
 
 .datentime {
-  width: 24%;
-  text-align: center;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border-radius: 20px;
-  text-align: center;
-  font-size: 20px;
-  font-weight: lighter;
-  cursor: pointer;
+    width: 24%;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: lighter;
+    cursor: pointer;
     color: wheat;
     position: absolute;
     top: 0px;
@@ -95,14 +95,15 @@ li {
 }
 
 .dotss {
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  /* background: var(--primary); */
-  text-align: center;
-  background-color: goldenrod;
-  box-shadow: 0 0 16px rgba(217, 217, 217, 0.9);
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    /* background: var(--primary); */
+    text-align: center;
+    background-color: goldenrod;
+    box-shadow: 0 0 16px rgba(217, 217, 217, 0.9);
 }
+
 i {
     color: #777;
 }
@@ -129,7 +130,7 @@ ul li a {
 /* side panel ends here  */
 
 .bg_video {
-    width: 84.30%;
+    width: 100%;
     position: relative;
 }
 
@@ -367,7 +368,7 @@ li span {
     color: #00a3e1;
 }
 
-#about_btn {
+#resume_download_btn {
     width: 220px;
     height: 40px;
     border: #00a3e1 2px solid;
@@ -379,7 +380,7 @@ li span {
     font-weight: bold;
 }
 
-#about_btn:hover {
+#resume_download_btn:hover {
     background-color: #00a3e1;
     transition: 200ms;
 }
@@ -509,3 +510,32 @@ textarea {
 }
 
 /* contact page css end here  */
+
+
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+.popup span{
+    width: 100px ;
+    height: 100px ;
+    position: fixed;
+    top: 40px;
+    right: 20px;
+}
+.popup img {
+    max-width: 90%;
+    max-height: 90%;
+    transition: 200ms;
+    border-radius: 30px;
+}
+
+.hidden {
+    display: none;
+}

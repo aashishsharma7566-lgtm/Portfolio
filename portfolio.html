@@ -18,26 +18,30 @@
                 <ul>
                     <li>
                         <i class="fa-regular fa-house"></i>
-                        <a href="index.html">home</a>
+                        <a href="index.html" id="home_btn">home</a>
                     </li>
                     <li>
                         <i class="fa-regular fa-user"></i>
-                        <a href="about.html">about me </a>
+                        <a href="about.html" id="about_btn">about me </a>
                     </li>
                     <li>
                         <i class="fa-regular fa-id-card"></i>
-                        <a href="portfolio.html">portfolio</a>
+                        <a href="portfolio.html" id="portfolio_btn">portfolio</a>
                     </li>
                     <li>
                         <i class="fa-solid fa-briefcase"></i>
-                        <a href="resume.html">resume</a>
+                        <a href="resume.html" id="resume_btn">resume</a>
                     </li>
                     <li>
                         <i class="fa-regular fa-envelope"></i>
-                        <a href="contact.html">contact</a>
+                        <a href="contact.html" id="contact_btn">contact</a>
                     </li>
                 </ul>
-
+                <div class="datentime">
+                    <div class="dot"></div>
+                    <div class="date"></div>
+                    <div class=time></div>
+                </div>
                 <div class="bottomcontent">
                     <div class="social">
                         <i class="fa-brands fa-square-facebook"></i>
@@ -63,19 +67,26 @@
                 <i class="fa-solid fa-briefcase icon"></i>
             </div>
             <div class="portfolio_slider">
-                <div class="box "><img src="images/images/image.png" alt=""><span>figma landing page to html </span> </div>
-                <div class="box "><img
-                        src="images/images/Screenshot 2026-02-06 170018.png"
-                        alt=""><span>myntra website clone </span></div>
-                <div class="box "><img
-                        src="images/images/Screenshot 2026-02-06 170204.png"
-                        alt=""><span>iip website </span> </div>
+                <div class="box "><img src="images/images/image.png" alt=""><span>figma landing page to html </span>
+                </div>
+                <div class="box "><img src="images/images/Screenshot 2026-02-06 170018.png" alt=""><span>myntra website
+                        clone </span></div>
+                <div class="box "><img src="images/images/Screenshot 2026-02-06 170204.png" alt=""><span>iip website
+                    </span> </div>
+                    <div class="box "><img src="images/images/image.png" alt=""><span>figma landing page to html </span>
+                </div>
+                <div class="box "><img src="images/images/Screenshot 2026-02-06 170204.png" alt=""><span>iip website
+                    </span> </div>
 
             </div>
+            <div id="popup" class="popup hidden">
+                <img id="popup-img"><span>X</span>
+            </div>
+
             <div class="btncon">
-        <button onclick=" nextimg()" id="port_btn1"> next</button>
-        <button id="port_btn2" onclick="prevousimg()"> prev</button>
-    </div>
+                <button onclick=" nextimg()" id="port_btn1"> next</button>
+                <button id="port_btn2" onclick="prevousimg()"> prev</button>
+            </div>
 
 
 
